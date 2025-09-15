@@ -14,6 +14,9 @@ app.use('/api/subscribe', require('./routes/subscribe'));
 app.use('/api/trips', require('./routes/trips'));
 app.use('/api/transactions', require('./routes/transactions'));
 app.use('/api/users', require('./routes/users'));
+app.get("/cheching",(req,res)=>{
+    res.send("Chal rha hai");
+})
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log('Server running on', PORT));
